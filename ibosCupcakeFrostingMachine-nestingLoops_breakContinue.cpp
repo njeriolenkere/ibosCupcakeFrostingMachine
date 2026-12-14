@@ -11,7 +11,7 @@ while (true)
         std::cout << "Enter a valid number: ";
         std::getline(std::cin, noOfcupcakes);
         continue;
-    }  
+    }  //string to int using std::stoi
         int stringtoint_noOfcupcakes = stoi(noOfcupcakes);
         for (int i = 1; i <= stringtoint_noOfcupcakes; i++)
     {
